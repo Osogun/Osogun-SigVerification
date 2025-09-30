@@ -1,0 +1,13 @@
+{
+    "model_name": "stack_hog",
+    "best_train_loss": 0.15149691700935364,
+    "best_val_loss": 0.04608680680394173,
+    "loss_on_test": 0.2285032421350479,
+    "best_threshold": 0.7171717171717172,
+    "accuracy": 0.6514877527535755,
+    "precision": 0.6148445336008024,
+    "recall": 0.8076416337285902,
+    "specificity": 0.4958976042008533,
+    "f1_score": 0.6981776765375853,
+    "fisher_ratio": 27.816624957845367
+}

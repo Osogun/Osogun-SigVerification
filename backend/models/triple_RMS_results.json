@@ -1,0 +1,13 @@
+{
+    "model_name": "triple_RMS",
+    "best_train_loss": 1.9169387817382812,
+    "best_val_loss": 2.4074387550354004,
+    "loss_on_test": 2.7839856147766113,
+    "best_threshold": 0.9090909090909092,
+    "accuracy": 0.7943448956107184,
+    "precision": 0.7818124407957057,
+    "recall": 0.8155467720685112,
+    "specificity": 0.7732195602231703,
+    "f1_score": 0.7983233919071417,
+    "fisher_ratio": 5.408894470264774
+}

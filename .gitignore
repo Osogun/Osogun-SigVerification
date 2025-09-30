@@ -1,0 +1,14 @@
+# ignoruj folder stuff w głównym katalogu
+/stuff/
+
+# ignoruj pliki tymczasowe Pythona
+__pycache__/
+*.pyc
+
+# ignoruj node_modules w katalogu głównym
+/node_modules/
+
+# ignoruj node_modules w podkatalogu frontend
+/frontend/node_modules/
+
+/pipeline/models/
